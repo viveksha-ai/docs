@@ -5,7 +5,10 @@ export default defineConfig({
   title: 'Вивекша — документация',
   description:
     'Платформа агентных систем: соберите ИИ-агента на канвасе или словами через своего агента. Интеграция с Битрикс24, MCP API, готовые базы знаний.',
-  sitemap: { hostname: 'https://viveksha-ai.github.io/docs' },
+  sitemap: {
+    hostname: 'https://viveksha-ai.github.io',
+    transformItems: items => items.map(item => ({ ...item, url: `docs/${item.url.replace(/^\//, '')}` }))
+  },
   base: '/docs/',
   // Яндекс.Метрика — общий счётчик с лендинга (ID 112090086).
   // CSP на /docs/ уже разрешает mc.yandex.ru + 'unsafe-inline'.
