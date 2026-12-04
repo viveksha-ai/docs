@@ -1,0 +1,14 @@
+# VIVEKSHA documentation
+
+> Official documentation for VIVEKSHA BOX and PRO: AI agents, canvas nodes, knowledge, and MCP API.
+
+- [Overview](https://docs.viveksha.ru/)
+- [BOX](https://docs.viveksha.ru/box/)
+- [Installation](https://docs.viveksha.ru/box/install.html)
+- [BOX quickstart](https://docs.viveksha.ru/box/quickstart.html)
+- [PRO quickstart](https://docs.viveksha.ru/guide/quickstart.html)
+- [Architecture](https://docs.viveksha.ru/concepts/architecture.html)
+- [MCP connection](https://docs.viveksha.ru/api/connection.html)
+- [MCP tools](https://docs.viveksha.ru/api/tools.html)
+- [Source Markdown](https://github.com/viveksha-ai/docs/tree/main/docs)
+- [Sitemap](https://docs.viveksha.ru/sitemap.xml)
