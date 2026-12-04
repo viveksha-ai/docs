@@ -1,0 +1,32 @@
+/* Кнопка «На главную» в шапке /docs/ (nav-bar-content-after) */
+.main-site-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: 12px;
+  padding: 5px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 20px;
+  color: var(--vp-button-brand-text);
+  background: var(--vp-button-brand-bg);
+  border: 1px solid var(--vp-button-brand-border);
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+  white-space: nowrap;
+}
+.main-site-btn::before {
+  content: '←';
+  font-weight: 700;
+}
+.main-site-btn:hover {
+  color: var(--vp-button-brand-hover-text);
+  background: var(--vp-button-brand-hover-bg);
+  border-color: var(--vp-button-brand-hover-border);
+}
+@media (max-width: 767px) {
+  .main-site-btn {
+    margin-left: 8px;
+    padding: 4px 10px;
+  }
+}
