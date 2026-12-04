@@ -5,16 +5,13 @@ export default defineConfig({
   title: 'Вивекша — документация',
   description:
     'Платформа агентных систем: соберите ИИ-агента на канвасе или словами через своего агента. Интеграция с Битрикс24, MCP API, готовые базы знаний.',
-  sitemap: {
-    hostname: 'https://viveksha-ai.github.io',
-    transformItems: items => items.map(item => ({ ...item, url: `docs/${item.url.replace(/^\//, '')}` }))
-  },
-  base: '/docs/',
+  sitemap: { hostname: 'https://docs.viveksha.ru' },
+  base: '/',
   // Яндекс.Метрика — общий счётчик с лендинга (ID 112090086).
   // CSP на /docs/ уже разрешает mc.yandex.ru + 'unsafe-inline'.
   // SPA-переходы между страницами считает theme/index.ts (ym 'hit').
   head: [
-    ['link', { rel: 'icon', type: 'image/x-icon', href: '/docs/favicon.ico' }],
+    ['link', { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' }],
     [
       'script',
       {},
@@ -31,7 +28,7 @@ export default defineConfig({
     const rel = pageData.relativePath
       .replace(/(^|\/)index\.md$/, '$1')
       .replace(/\.md$/, '.html')
-    const url = `https://viveksha-ai.github.io/docs/${rel}`
+    const url = `https://docs.viveksha.ru/${rel}`
     const title = pageData.title || 'VIVEKSHA-PRO'
     const description =
       pageData.frontmatter?.description ||

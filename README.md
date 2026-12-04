@@ -2,7 +2,7 @@
 
 Официальная документация платформы Вивекша: BOX, облако PRO, ноды, знания и MCP API.
 
-- [Читать документацию](https://viveksha-ai.github.io/docs/)
+- [Читать документацию](https://docs.viveksha.ru/)
 - [Сайт Вивекши](https://viveksha.ru/)
 - [Скачать BOX](https://viveksha.ru/download)
 
